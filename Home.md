@@ -34,7 +34,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_hom_equalizer.lean
 - [ ] normed_group_quotient.lean
 - [ ] order_basic.lean  -- PR 7469
-- [ ] pi_nat_apply.lean
+- [x] pi_nat_apply.lean -- PR 7492
 - [ ] preadditive_category.lean
 - [ ] pseudo_metric.lean
 - [ ] quotient_group.lean
