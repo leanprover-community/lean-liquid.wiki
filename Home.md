@@ -28,7 +28,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] linear_algebra.lean
 - [ ] nnreal.lean  -- PR #7471
 - [ ] normed_group.lean
-- [] normed_group_hom.lean --PR #7459, #7468 and #7474
+- [x] normed_group_hom.lean --PR #7459, #7468 and #7474
 - [ ] normed_group_hom_bound_by.lean
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
