@@ -2,7 +2,7 @@
 
 Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] Fintype/basic.lean
+- [ ] Fintype/basic.lean -- PR #7491
 - [ ] Gordan.lean
 - [ ] Profinite.lean
 - [ ] Profinite/functorial_limit.lean
