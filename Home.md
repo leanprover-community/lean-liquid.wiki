@@ -6,10 +6,10 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] Gordan.lean
 - [ ] Profinite.lean
 - [ ] Profinite/functorial_limit.lean
-- [ ] Profinite/limits.lean
+- [ ] Profinite/limits.lean -- PR #7448
 - [ ] Profinite/locally_constant.lean
 - [ ] Profinite/nhds.lean
-- [ ] Top/limits.lean
+- [ ] Top/limits.lean -- #7448
 - [ ] arrow.lean  -- PR exists
 - [ ] big_operators_basic.lean  -- PR #7470
 - [ ] category.lean  -- PR exists
