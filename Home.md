@@ -32,7 +32,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_hom_bound_by.lean
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
-- [ ] normed_group_quotient.lean
+- [ ] normed_group_quotient.lean --RB working on it
 - [ ] order_basic.lean  -- PR 7469
 - [x] pi_nat_apply.lean -- PR 7492
 - [ ] preadditive_category.lean
