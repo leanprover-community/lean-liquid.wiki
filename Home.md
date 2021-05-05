@@ -37,7 +37,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [x] pi_nat_apply.lean -- PR 7492
 - [ ] preadditive_category.lean
 - [ ] pseudo_metric.lean
-- [ ] quotient_group.lean
+- [ ] quotient_group.lean --mk'_eq_mk'_iff in #7523 
 - [ ] real_Inf.lean
 - [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
