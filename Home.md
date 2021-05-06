@@ -40,7 +40,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
-- [ ] uniform_space_cauchy.lean
+- [x] uniform_space_cauchy.lean -- PR #7528
 - [x] ~~filter_at_top_bot.lean  -- PR 7469~~
 - [x] ~~category.lean  -- PR exists~~
 - [x] ~~big_operators_basic.lean  -- PR #7470~~
