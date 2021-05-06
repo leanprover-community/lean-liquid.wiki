@@ -4,7 +4,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 
 - [ ] Fintype/basic.lean -- PR #7491
 - [ ] Gordan.lean
-- [ ] Profinite.lean
+- [x] Profinite.lean -- PR #7529
 - [ ] Profinite/functorial_limit.lean
 - [ ] Profinite/limits.lean -- PR #7448
 - [ ] Profinite/locally_constant.lean
