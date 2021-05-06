@@ -11,12 +11,9 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] Profinite/nhds.lean
 - [ ] Top/limits.lean -- #7448
 - [ ] arrow.lean  -- PR exists
-- [ ] big_operators_basic.lean  -- PR #7470
-- [ ] category.lean  -- PR exists
 - [ ] curry.lean  -- PR #7458
 - [ ] dfinsupp.lean
 - [ ] equalizers.lean
-- [ ] filter_at_top_bot.lean  -- PR 7469
 - [ ] finsupp.lean
 - [ ] free_abelian_group.lean
 - [ ] grading.lean
@@ -44,3 +41,6 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] specific_limit.lean
 - [ ] tsum.lean
 - [ ] uniform_space_cauchy.lean
+- [x] ~~filter_at_top_bot.lean  -- PR 7469~~
+- [x] ~~category.lean  -- PR exists~~
+- [x] ~~big_operators_basic.lean  -- PR #7470~~
