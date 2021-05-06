@@ -32,7 +32,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_quotient.lean --RB working on it
 - [ ] order_basic.lean  -- PR 7469
 - [x] pi_nat_apply.lean -- PR 7492
-- [ ] preadditive_category.lean
+- [x] preadditive_category.lean -- PR 7533
 - [ ] pseudo_metric.lean
 - [x] quotient_group.lean --PR #7523 
 - [x] real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε
