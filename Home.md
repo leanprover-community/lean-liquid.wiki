@@ -35,7 +35,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] preadditive_category.lean
 - [ ] pseudo_metric.lean
 - [x] quotient_group.lean --PR #7523 
-- [x] real_Inf.lean --PR #7524. NB: some names are different
+- [x] real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε
 - [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
