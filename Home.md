@@ -35,12 +35,12 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [x] preadditive_category.lean -- PR 7533
 - [ ] pseudo_metric.lean
 - [x] quotient_group.lean --PR #7523 mk'_eq_mk'_iff has become eq_iff_div_mem
-- [x] real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε
 - [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
 - [x] uniform_space_cauchy.lean -- PR #7528
+- [x] ~~real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε~~
 - [x] ~~filter_at_top_bot.lean  -- PR 7469~~
 - [x] ~~category.lean  -- PR exists~~
 - [x] ~~big_operators_basic.lean  -- PR #7470~~
