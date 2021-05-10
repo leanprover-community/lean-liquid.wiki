@@ -39,7 +39,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
-- [x] uniform_space_cauchy.lean -- PR #7528
+- [x] ~~uniform_space_cauchy.lean -- PR #7528~~
 - [x] ~~pi_nat_apply.lean -- PR 7492~~
 - [x] ~~real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε~~
 - [x] ~~filter_at_top_bot.lean  -- PR 7469~~
