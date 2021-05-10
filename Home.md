@@ -2,11 +2,9 @@
 
 Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] Fintype/basic.lean -- PR #7491
 - [ ] Gordan.lean
 - [x] Profinite.lean -- PR #7529
 - [ ] Profinite/functorial_limit.lean
-- [ ] Profinite/limits.lean -- PR #7448
 - [ ] Profinite/locally_constant.lean
 - [ ] Profinite/nhds.lean
 - [ ] Top/limits.lean -- #7448
@@ -39,6 +37,8 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~Fintype/basic.lean -- PR #7491~~
+- [x] ~~Profinite/limits.lean -- PR #7448~~
 - [x] ~~uniform_space_cauchy.lean -- PR #7528~~
 - [x] ~~pi_nat_apply.lean -- PR 7492~~
 - [x] ~~real_Inf.lean --PR #7524. NB: some names are different and we use 0 < ε~~
