@@ -9,8 +9,6 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] Profinite/nhds.lean
 - [ ] Top/limits.lean -- #7448
 - [ ] arrow.lean  -- PR exists
-- [ ] curry.lean  -- PR #7458
-- [x] data_set_lattice.lean -- PR #7557
 - [ ] dfinsupp.lean
 - [ ] equalizers.lean
 - [ ] finsupp.lean
@@ -35,6 +33,8 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~data_set_lattice.lean -- PR #7557~~
+- [x] ~~curry.lean  -- PR #7458~~
 - [x] ~~order_basic.lean  -- PR 7469~~
 - [x] ~~Fintype/basic.lean -- PR #7491~~
 - [x] ~~Profinite/limits.lean -- PR #7448~~
