@@ -29,14 +29,13 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
 - [ ] normed_group_quotient.lean --RB and PM working on it
-- [ ] order_basic.lean  -- PR 7469
 - [x] preadditive_category.lean -- PR 7533
 - [ ] pseudo_metric.lean
-- [x] quotient_group.lean --PR #7523 mk'_eq_mk'_iff has become quotient_add_group.eq_iff_sub_mem and it uses ↑ instead of mk'
 - [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~order_basic.lean  -- PR 7469~~
 - [x] ~~Fintype/basic.lean -- PR #7491~~
 - [x] ~~Profinite/limits.lean -- PR #7448~~
 - [x] ~~uniform_space_cauchy.lean -- PR #7528~~
@@ -45,3 +44,4 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [x] ~~filter_at_top_bot.lean  -- PR 7469~~
 - [x] ~~category.lean  -- PR exists~~
 - [x] ~~big_operators_basic.lean  -- PR #7470~~
+- [x] ~~quotient_group.lean --PR #7523 mk'_eq_mk'_iff has become quotient_add_group.eq_iff_sub_mem and it uses ↑ instead of mk'~~
