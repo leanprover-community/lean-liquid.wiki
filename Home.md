@@ -22,7 +22,6 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] linear_algebra.lean
 - [ ] nnreal.lean  -- PR #7471
 - [ ] normed_group.lean -- Patrick will work on it once #7528 lands
-- [x] normed_group_hom.lean --PR ~~#7459, #7468~~ and #7474
 - [ ] normed_group_hom_bound_by.lean
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
@@ -33,6 +32,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~normed_group_hom.lean --PR #7459, #7468 and #7474~~
 - [x] ~~data_set_lattice.lean -- PR #7557~~
 - [x] ~~curry.lean  -- PR #7458~~
 - [x] ~~order_basic.lean  -- PR 7469~~
