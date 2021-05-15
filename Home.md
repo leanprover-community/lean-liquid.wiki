@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] Gordan.lean
-- [x] Profinite.lean -- PR #7529
 - [ ] Profinite/functorial_limit.lean
 - [ ] Profinite/locally_constant.lean
 - [ ] Profinite/nhds.lean
@@ -26,12 +25,13 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
 - [ ] normed_group_quotient.lean --RB and PM working on it
-- [x] preadditive_category.lean -- PR 7533
 - [ ] pseudo_metric.lean
 - [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~preadditive_category.lean -- PR 7533~~
+- [x] ~~Profinite.lean -- PR #7529~~
 - [x] ~~normed_group_hom.lean --PR #7459, #7468 and #7474~~
 - [x] ~~data_set_lattice.lean -- PR #7557~~
 - [x] ~~curry.lean  -- PR #7458~~
