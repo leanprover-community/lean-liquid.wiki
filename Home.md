@@ -25,10 +25,10 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group_hom_equalizer.lean
 - [ ] normed_group_quotient.lean --RB and PM working on it
 - [ ] pseudo_metric.lean
-- [ ] simplicial/augmented.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] simplicial/augmented.lean -- PR #7614
 - [x] nnreal.lean  -- PR #7471
 - [x] ~~preadditive_category.lean -- PR 7533~~
 - [x] ~~Profinite.lean -- PR #7529~~
