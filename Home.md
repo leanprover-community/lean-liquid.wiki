@@ -19,7 +19,6 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] int_grading_lemma.lean
 - [ ] kronecker.lean
 - [ ] linear_algebra.lean
-- [ ] nnreal.lean  -- PR #7471
 - [ ] normed_group.lean -- Patrick will work on it once #7528 lands
 - [ ] normed_group_hom_bound_by.lean
 - [ ] normed_group_hom_completion.lean
@@ -30,6 +29,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] nnreal.lean  -- PR #7471
 - [x] ~~preadditive_category.lean -- PR 7533~~
 - [x] ~~Profinite.lean -- PR #7529~~
 - [x] ~~normed_group_hom.lean --PR #7459, #7468 and #7474~~
