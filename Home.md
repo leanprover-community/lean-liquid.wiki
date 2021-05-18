@@ -28,8 +28,8 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
-- [x] simplicial/augmented.lean -- PR #7614
-- [x] nnreal.lean  -- PR #7471
+- [x] ~~simplicial/augmented.lean -- PR #7614~~
+- [x] ~~nnreal.lean  -- PR #7471~~
 - [x] ~~preadditive_category.lean -- PR 7533~~
 - [x] ~~Profinite.lean -- PR #7529~~
 - [x] ~~normed_group_hom.lean --PR #7459, #7468 and #7474~~
