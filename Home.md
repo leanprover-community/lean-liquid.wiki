@@ -20,14 +20,14 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] kronecker.lean
 - [ ] linear_algebra.lean
 - [ ] normed_group.lean -- Patrick will work on it once #7528 lands
-- [ ] normed_group_hom_bound_by.lean
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
-- [ ] normed_group_quotient.lean --RB and PM working on it
+- [ ] normed_group_hom.lean -- PR #7860 RB working on this
 - [ ] pseudo_metric.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~normed_group_quotient.lean~~ --RB and PM working on it
 - [x] ~~simplicial/augmented.lean -- PR #7614~~
 - [x] ~~nnreal.lean  -- PR #7471~~
 - [x] ~~preadditive_category.lean -- PR 7533~~
