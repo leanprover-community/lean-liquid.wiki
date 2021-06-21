@@ -22,7 +22,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] normed_group.lean -- Patrick will work on it once #7528 lands
 - [ ] normed_group_hom_completion.lean
 - [ ] normed_group_hom_equalizer.lean
-- [ ] normed_group_hom.lean -- PR #7860 RB working on this
+- [ ] normed_group_hom.lean
 - [ ] pseudo_metric.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
