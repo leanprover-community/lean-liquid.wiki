@@ -19,12 +19,12 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] int_grading_lemma.lean
 - [ ] kronecker.lean
 - [ ] linear_algebra.lean
-- [ ] normed_group.lean -- Patrick will work on it once #7528 lands
-- [ ] normed_group_hom.lean
 - [ ] pseudo_metric.lean
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~normed_group.lean -- Patrick will work on it once #7528 lands~~
+- [x] ~~normed_group_hom.lean~~
 - [x] ~~normed_group_hom_completion.lean~~
 - [x] ~~normed_group_hom_equalizer.lean -- #8228~~
 - [x] ~~normed_group_quotient.lean --RB and PM working on it~~
