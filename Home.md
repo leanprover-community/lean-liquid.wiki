@@ -20,10 +20,10 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] kronecker.lean
 - [ ] linear_algebra.lean
 - [ ] pseudo_metric.lean
-- [ ] SemiNormedGroup.lean -- #9710 #9711 and #9712
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
+- [x] ~~SemiNormedGroup.lean -- #9710 #9711 and #9712~~
 - [x] ~~normed_group.lean -- Patrick will work on it once #7528 lands~~
 - [x] ~~normed_group_hom.lean~~
 - [x] ~~normed_group_hom_completion.lean~~
