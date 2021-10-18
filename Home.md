@@ -20,6 +20,7 @@ Check status using `git ls-files | grep for_mathlib | xargs wc -l` from the repo
 - [ ] kronecker.lean
 - [ ] linear_algebra.lean
 - [ ] pseudo_metric.lean
+- [ ] SemiNormedGroup_Completion.lean -- #9788
 - [ ] simplicial/complex.lean
 - [ ] specific_limit.lean
 - [ ] tsum.lean
